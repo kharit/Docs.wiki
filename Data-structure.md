@@ -1,7 +1,7 @@
 ## ddUser
 
 | Parameter name       | Type             | Comments |
-|----------------------+------------------+----------|
+|----------------------|------------------|----------|
 | id                   | String           |          |
 | version              | String           |          |
 | name                 | [String: String] |          |
