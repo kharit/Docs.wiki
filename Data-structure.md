@@ -72,28 +72,28 @@
 
 ## Step
 
-id
-version
-name
-changedAt
-changedBy
-toBeApprovedBy
-approvedBy
-approvalFlow
-tagIDs
-bpmID
-solutionIDs
-scenarioIDs
-stepType
-badge
-connectionIDs
-processDescription
-technicalDescription
-foreword
-afterword
-KUInstruction
-roleID
-systemID
+* id
+* version
+* name
+* changedAt
+* changedBy
+* toBeApprovedBy
+* approvedBy
+* approvalFlow
+* tagIDs
+* bpmID
+* solutionIDs
+* scenarioIDs
+* stepType
+* badge
+* connectionIDs
+* processDescription
+* technicalDescription
+* foreword
+* afterword
+* KUInstruction
+* roleID
+* systemID
 
 ## Connection
 
