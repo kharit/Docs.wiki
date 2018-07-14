@@ -1,4 +1,4 @@
-Welcome to the DD wiki!
+Welcome to the wiki!
 
 * [[Architecture]]
 * [[Data structure]]
